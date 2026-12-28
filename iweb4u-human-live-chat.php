@@ -2,8 +2,8 @@
 /**
  * Plugin Name:       iweb4u Human Live Chat
  * Plugin URI:        https://chatbell.io/en/wordpress/
- * Description:       Live chat answered by real people, with the ChatBell service: visitors write, your phone rings, you or your team answer. Enter the key of your chat under Settings → ChatBell.
- * Version:           1.2.1
+ * Description:       Live chat for your website, with the ChatBell service: your team answers in person, a chatbot answers, or both. You decide. Enter the key of your chat under Settings → ChatBell.
+ * Version:           1.2.3
  * Requires at least: 5.0
  * Requires PHP:      7.2
  * Author:            ChatBell
@@ -18,7 +18,7 @@ if (!defined('ABSPATH')) {
     exit;
 }
 
-define('CHATBELL_WP_VERSION', '1.2.1');
+define('CHATBELL_WP_VERSION', '1.2.3');
 define('CHATBELL_WP_SCRIPT', 'https://webcheck-pro.ch/chat.js');
 
 /**
@@ -103,7 +103,7 @@ function chatbell_wp_page()
         <?php if ($key === '') : ?>
             <div class="card" style="max-width: 640px;">
                 <h2 class="title"><?php echo esc_html(__('No account yet?', 'iweb4u-human-live-chat')); ?></h2>
-                <p><?php echo esc_html(__('ChatBell is a paid service: 29 a month in CHF, EUR or USD, plus VAT where applicable. The first month is free; people from your team answer.', 'iweb4u-human-live-chat')); ?></p>
+                <p><?php echo esc_html(__('ChatBell is a paid service: 29 a month in CHF, EUR or USD, plus VAT where applicable. The first month is free. Your team answers, and if you like a chatbot does too, at no extra cost.', 'iweb4u-human-live-chat')); ?></p>
                 <p><a class="button button-primary" href="<?php echo esc_url(chatbell_wp_trial_url()); ?>" target="_blank" rel="noopener noreferrer"><?php echo esc_html(__('Try free for 30 days', 'iweb4u-human-live-chat')); ?></a></p>
             </div>
         <?php endif; ?>

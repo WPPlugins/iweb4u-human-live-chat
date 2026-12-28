@@ -1,28 +1,46 @@
 === iweb4u Human Live Chat ===
 Contributors: chatbell
-Tags: live chat, chat, customer service, contact, website chat
+Tags: live chat, chatbot, ai chat, customer service, contact
 Requires at least: 5.0
 Tested up to: 7.2
 Requires PHP: 7.2
-Stable tag: 1.2.1
+Stable tag: 1.2.3
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-Live chat with real people: visitors write, your phone rings, and you or your team answer under your real first names.
+Live chat that leaves the choice to you and your visitors: talk to a person from your team, to a chatbot, or use both.
 
 == Description ==
 
-iweb4u Human Live Chat brings ChatBell to your WordPress website: live chat answered by real people. A visitor writes, your phone rings, and you or someone from your team answers, under your real first name. If nobody is available, the window says so honestly and takes a message with e-mail or phone number, which you receive by e-mail.
+iweb4u Human Live Chat brings ChatBell to your WordPress website, the live chat that leaves the choice to you and to your visitors: a person or a chatbot. You decide whether your team answers, a chatbot, or both together. And when the chatbot answers, every visitor can ask for a person instead. A visitor writes, your phone rings, and you or someone from your team answers, under your real first name. If you like, you switch on the chatbot (we call it the assistant): it answers simple questions from the content of your website, day and night, at no extra cost.
 
-**Price:** 29 a month in CHF, EUR or USD, plus VAT where applicable (Switzerland and Liechtenstein: 8.1%). The first month is free. One version with everything included; you can cancel any time in your account.
+**You choose, and your visitors choose**
+
+* **People only** (default): you and your team answer. If nobody is available, the window says so honestly and takes a message with e-mail or phone number.
+* **Chatbot when nobody is there:** people answer while someone from your team is in the chat; otherwise the chatbot does.
+* **Chatbot first:** at the start of the chat, the visitor chooses between a person and the chatbot, and can switch to a person at any time.
+
+You set this for each chat in your ChatBell account and can change it at any time.
+
+**Price:** 29 a month in CHF, EUR or USD, plus VAT where applicable (Switzerland and Liechtenstein: 8.1%). The first month is free. One version with everything included, the chatbot too; you can cancel any time in your account.
 
 This plugin adds the ChatBell chat window to your WordPress website. You need a ChatBell account: https://chatbell.io/en/wordpress/
+
+**What the chatbot does**
+
+* Answers from up to 25 pages of your website and names the page the answer comes from
+* Reads your website again every week, so it stays up to date
+* Uses facts you add yourself, such as prices, holidays or delivery times
+* Follows your instructions, and skips the pages you exclude
+* Answers in the visitor’s language
+* Says so when it does not know something, and offers to pass the question on to your team
+* Is always marked as automatic, with a link to write to a person
 
 **What your visitors get**
 
 * A chat button at the bottom right; the window never opens by itself
-* Answers from people, shown with their real first name
-* “Available now” or “Not available right now” in the window, so nobody writes into the void
+* Answers from people, shown with their real first name, or from the chatbot, clearly marked as automatic
+* “Available now” or “Not available right now” in the window, so nobody writes into the void (when people answer)
 * A message form with e-mail or phone when nobody is around
 * Window texts in English, German, French, Italian, Spanish, Portuguese and Dutch
 
@@ -31,7 +49,7 @@ This plugin adds the ChatBell chat window to your WordPress website. You need a 
 * A notification on your phone when somebody writes, without an app from a store
 * Up to five people per chat, at the computer or on the phone
 * Each person decides when their phone may ring
-* Saved replies, internal notes, handing a conversation to a colleague
+* Saved replies, automatic replies to keywords, internal notes, handing a conversation to a colleague
 * A “Book an appointment” button with your own booking link
 
 **Privacy by design**
@@ -46,13 +64,13 @@ This plugin connects your website to the ChatBell service, which runs on the Cha
 
 * **What is loaded and when:** Only after you have entered the key of your chat under Settings → ChatBell, every page of your website (not the admin area) loads the script https://webcheck-pro.ch/chat.js. Without a key the plugin makes no connection at all.
 * **What is sent:** When the page has loaded, the visitor’s browser asks webcheck-pro.ch for the settings of your chat (your chat key and the page language). Only when a visitor opens the window and writes are the messages, the time, the language and the page address sent to the chat server. If the visitor leaves a message, the name and the e-mail address or phone number they enter are sent as well.
-* **Only if you switch on the optional assistant** in your ChatBell account (off by default): ChatBell reads up to 25 public pages of your website, and the visitor’s questions are processed by a language model at Google Cloud in the European Union to write the answer. Questions and answers are not stored there.
+* **Only if you switch on the chatbot (assistant)** in your ChatBell account (off by default): ChatBell reads up to 25 public pages of your website, and the visitor’s questions are processed by a language model at Google Cloud in the European Union to write the answer. Questions and answers are not stored there.
 * **What is not done:** ChatBell sets no cookies and does not store the visitor’s IP address in the chat. Like every web server, the chat server keeps access logs (including the IP address) for 14 days for operation and security.
 
 Terms of service: https://chatbell.io/en/terms/
 Privacy policy: https://chatbell.io/en/privacy/
 
-Your own privacy policy should mention the chat, and the assistant if you use it; your ChatBell account contains a suggested text.
+Your own privacy policy should mention the chat, and the chatbot if you use it; your ChatBell account contains a suggested text.
 
 == Installation ==
 
@@ -66,9 +84,17 @@ The chat only runs on the websites entered for your chat.
 
 == Frequently Asked Questions ==
 
-= Is ChatBell a chatbot? =
+= Can I use a chatbot? =
 
-No. People answer: you or your team, under your real first names. No conversation goes to a language model unless you switch on the optional assistant in your ChatBell account. It is off by default, costs nothing extra and answers simple questions from the content of your website, either only when nobody from your team is there or first, until the visitor asks for a person. The chat window always marks its answers as automatic.
+Yes. The chatbot is included at no extra cost. You switch it on in your ChatBell account under “Set up” and choose whether it answers first or only when nobody from your team is in the chat. It answers from the content of your website and from facts you add, and it is always marked as automatic.
+
+= Can I use ChatBell without a chatbot? =
+
+Yes, that is the default. Unless you switch the chatbot on, only you and your team answer, and no conversation goes to a language model.
+
+= Can a person take over from the chatbot? =
+
+Yes. The visitor can ask for a person at any time. Your phone rings, and you or your team continue the conversation.
 
 = Do I need an account? =
 
@@ -76,7 +102,7 @@ Yes. The plugin only adds the chat window; the chat itself runs on the ChatBell 
 
 = What does it cost? =
 
-29 a month in CHF, EUR or USD, plus VAT where applicable. Unlimited conversations, up to five people per chat, no extra charges for features.
+29 a month in CHF, EUR or USD, plus VAT where applicable. Unlimited conversations, up to five people per chat, the chatbot included, no extra charges for features.
 
 = What happens when nobody is available? =
 
@@ -100,11 +126,16 @@ The stored key is deleted. Your ChatBell account and its conversations are not a
 
 == Screenshots ==
 
-1. The chat window on a website: a person from the team answers under her first name.
-2. Answering in the ChatBell account at the computer, with saved replies.
-3. The same conversation view on the phone.
+1. The visitor chooses: talk to a person, or let the assistant (the chatbot) answer.
+2. The chatbot answers from the content of the website and names its source; the visitor can write to a person at any time.
+3. A person from the team answers under her first name.
+4. Answering in the ChatBell account at the computer, with saved replies.
+5. The same conversation view on the phone.
 
 == Changelog ==
+
+= 1.2.3 =
+* The optional chatbot is described properly: who answers, what the chatbot does, a screenshot, and a note on the settings page.
 
 = 1.2.1 =
 * The price is shown with its currencies on the settings page and at the top of the description.
@@ -140,6 +171,9 @@ The stored key is deleted. Your ChatBell account and its conversations are not a
 * First version.
 
 == Upgrade Notice ==
+
+= 1.2.3 =
+Describes the optional chatbot. Your key stays as it is.
 
 = 1.2.1 =
 Clearer price information. Your key stays as it is.

@@ -31,8 +31,8 @@ msgstr "Non avete ancora un account?"
 msgid "Try free for 30 days"
 msgstr "Provate gratis per 30 giorni"
 
-msgid "ChatBell is a paid service: 29 a month in CHF, EUR or USD, plus VAT where applicable. The first month is free; people from your team answer."
-msgstr "ChatBell è un servizio a pagamento: 29 al mese in CHF, EUR o USD, più IVA se dovuta. Il primo mese è gratuito; rispondono persone del vostro team."
+msgid "ChatBell is a paid service: 29 a month in CHF, EUR or USD, plus VAT where applicable. The first month is free. Your team answers, and if you like a chatbot does too, at no extra cost."
+msgstr "ChatBell è un servizio a pagamento: 29 al mese in CHF, EUR o USD, più IVA se dovuta. Il primo mese è gratuito. Risponde il vostro team e, se volete, anche un chatbot, senza costi aggiuntivi."
 
-msgid "Live chat answered by real people, with the ChatBell service: visitors write, your phone rings, you or your team answer. Enter the key of your chat under Settings → ChatBell."
-msgstr "Live chat con persone vere: i visitatori scrivono, il vostro telefono squilla, rispondete voi o il vostro team. Inserite la chiave della vostra chat sotto Impostazioni → ChatBell."
+msgid "Live chat for your website, with the ChatBell service: your team answers in person, a chatbot answers, or both. You decide. Enter the key of your chat under Settings → ChatBell."
+msgstr "Live chat per il vostro sito: risponde il vostro team di persona, un chatbot o entrambi. Decidete voi. Inserite la chiave della vostra chat sotto Impostazioni → ChatBell."
