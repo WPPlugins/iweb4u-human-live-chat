@@ -3,7 +3,7 @@
  * Plugin Name:       iweb4u Human Live Chat
  * Plugin URI:        https://chatbell.io/en/wordpress/
  * Description:       Live chat answered by real people, with the ChatBell service: visitors write, your phone rings, you or your team answer. Enter the key of your chat under Settings → ChatBell.
- * Version:           1.1.4
+ * Version:           1.2.0
  * Requires at least: 5.0
  * Requires PHP:      7.2
  * Author:            ChatBell
@@ -11,42 +11,32 @@
  * License:           GPL-2.0-or-later
  * License URI:       https://www.gnu.org/licenses/gpl-2.0.html
  * Text Domain:       iweb4u-human-live-chat
+ * Domain Path:       /languages
  */
 
 if (!defined('ABSPATH')) {
     exit;
 }
 
-define('CHATBELL_WP_VERSION', '1.1.4');
+define('CHATBELL_WP_VERSION', '1.2.0');
 define('CHATBELL_WP_SCRIPT', 'https://webcheck-pro.ch/chat.js');
 
-/** German admin texts when the site runs in German, English otherwise. */
-function chatbell_wp_text($key)
+/**
+ * Texts of the settings page: a language pack from WordPress.org comes first, otherwise the files in /languages are used.
+ * One file serves all variants of a language (de_CH, de_AT, es_MX …); Portuguese has one for Portugal and one for Brazil.
+ */
+function chatbell_wp_load_texts()
 {
-    $de = strpos((string) get_locale(), 'de') === 0;
-    $t = array(
-        'title'    => array('ChatBell', 'ChatBell'),
-        'key'      => array('Key of your chat', 'Schlüssel Ihres Chats'),
-        'help'     => array(
-            'You find the key in your ChatBell account under “Account and team” → “Install” (for a chat set up by a web agency: in the agency panel on the page “ChatBell”, “Set up” → “Install”). You can also paste the whole line of code; the key is taken from it.',
-            'Den Schlüssel finden Sie in Ihrem ChatBell-Konto unter «Konto und Team» → «Einbauen» (bei einem Chat, den eine Web-Agentur eingerichtet hat: im Agentur-Panel auf der Seite «ChatBell» unter «Einrichten» → «Einbauen»). Sie können auch die ganze Code-Zeile einfügen; der Schlüssel wird herausgelesen.',
-        ),
-        'on'       => array('The chat window is shown on your website.', 'Das Chat-Fenster wird auf Ihrer Website angezeigt.'),
-        'off'      => array('No valid key yet: the chat window is not shown.', 'Noch kein gültiger Schlüssel: Das Chat-Fenster wird nicht angezeigt.'),
-        'domain'   => array(
-            'The chat only runs on the websites entered for this chat.',
-            'Der Chat läuft nur auf den Websites, die beim Chat eingetragen sind.',
-        ),
-        'settings' => array('Settings', 'Einstellungen'),
-        'noaccount' => array('No account yet?', 'Noch kein Konto?'),
-        'trial'    => array('Try free for 30 days', '30 Tage kostenlos testen'),
-        'trialnote' => array(
-            'ChatBell is a paid service (29 a month, plus VAT where applicable). The first month is free; people from your team answer.',
-            'ChatBell ist ein bezahlter Dienst (29 pro Monat, zuzüglich MWST, wo sie anfällt). Der erste Monat ist kostenlos; es antworten Menschen aus Ihrem Team.',
-        ),
-    );
-    return isset($t[$key]) ? $t[$key][$de ? 1 : 0] : '';
+    $locale = function_exists('determine_locale') ? determine_locale() : get_locale();
+    if (file_exists(WP_LANG_DIR . '/plugins/iweb4u-human-live-chat-' . $locale . '.mo')) {
+        return;
+    }
+    $lang = $locale === 'pt_BR' ? 'pt_BR' : substr((string) $locale, 0, 2);
+    if (in_array($lang, array('de', 'fr', 'it', 'es', 'pt', 'pt_BR', 'ru'), true)) {
+        load_textdomain('iweb4u-human-live-chat', plugin_dir_path(__FILE__) . 'languages/iweb4u-human-live-chat-' . $lang . '.mo');
+    }
 }
+add_action('init', 'chatbell_wp_load_texts');
 
 /** Sign-up page on chatbell.io in the language of the site; ?quelle=wordpress marks where the visitor came from. */
 function chatbell_wp_trial_url()
@@ -95,16 +85,16 @@ function chatbell_wp_page()
     $key = chatbell_wp_key();
     ?>
     <div class="wrap">
-        <h1><?php echo esc_html(chatbell_wp_text('title')); ?></h1>
+        <h1>ChatBell</h1>
         <form method="post" action="options.php">
             <?php settings_fields('chatbell'); ?>
             <table class="form-table" role="presentation">
                 <tr>
-                    <th scope="row"><label for="chatbell_key"><?php echo esc_html(chatbell_wp_text('key')); ?></label></th>
+                    <th scope="row"><label for="chatbell_key"><?php echo esc_html(__('Key of your chat', 'iweb4u-human-live-chat')); ?></label></th>
                     <td>
                         <input type="text" id="chatbell_key" name="chatbell_key" value="<?php echo esc_attr($key); ?>" class="regular-text code" autocomplete="off" spellcheck="false">
-                        <p class="description"><?php echo esc_html(chatbell_wp_text('help')); ?></p>
-                        <p class="description"><strong><?php echo esc_html(chatbell_wp_text($key !== '' ? 'on' : 'off')); ?></strong> <?php echo esc_html(chatbell_wp_text('domain')); ?></p>
+                        <p class="description"><?php echo esc_html(__('You find the key in your ChatBell account under “Account and team” → “Install” (for a chat set up by a web agency: in the agency panel on the page “ChatBell”, “Set up” → “Install”). You can also paste the whole line of code; the key is taken from it.', 'iweb4u-human-live-chat')); ?></p>
+                        <p class="description"><strong><?php echo esc_html($key !== '' ? __('The chat window is shown on your website.', 'iweb4u-human-live-chat') : __('No valid key yet: the chat window is not shown.', 'iweb4u-human-live-chat')); ?></strong> <?php echo esc_html(__('The chat only runs on the websites entered for this chat.', 'iweb4u-human-live-chat')); ?></p>
                     </td>
                 </tr>
             </table>
@@ -112,9 +102,9 @@ function chatbell_wp_page()
         </form>
         <?php if ($key === '') : ?>
             <div class="card" style="max-width: 640px;">
-                <h2 class="title"><?php echo esc_html(chatbell_wp_text('noaccount')); ?></h2>
-                <p><?php echo esc_html(chatbell_wp_text('trialnote')); ?></p>
-                <p><a class="button button-primary" href="<?php echo esc_url(chatbell_wp_trial_url()); ?>" target="_blank" rel="noopener noreferrer"><?php echo esc_html(chatbell_wp_text('trial')); ?></a></p>
+                <h2 class="title"><?php echo esc_html(__('No account yet?', 'iweb4u-human-live-chat')); ?></h2>
+                <p><?php echo esc_html(__('ChatBell is a paid service (29 a month, plus VAT where applicable). The first month is free; people from your team answer.', 'iweb4u-human-live-chat')); ?></p>
+                <p><a class="button button-primary" href="<?php echo esc_url(chatbell_wp_trial_url()); ?>" target="_blank" rel="noopener noreferrer"><?php echo esc_html(__('Try free for 30 days', 'iweb4u-human-live-chat')); ?></a></p>
             </div>
         <?php endif; ?>
     </div>
@@ -155,7 +145,7 @@ add_filter('script_loader_tag', 'chatbell_wp_script_tag', 10, 3);
 
 function chatbell_wp_links($links)
 {
-    array_unshift($links, '<a href="' . esc_url(admin_url('options-general.php?page=chatbell')) . '">' . esc_html(chatbell_wp_text('settings')) . '</a>');
+    array_unshift($links, '<a href="' . esc_url(admin_url('options-general.php?page=chatbell')) . '">' . esc_html(__('Settings', 'iweb4u-human-live-chat')) . '</a>');
     return $links;
 }
 add_filter('plugin_action_links_' . plugin_basename(__FILE__), 'chatbell_wp_links');

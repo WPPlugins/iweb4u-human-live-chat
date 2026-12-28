@@ -1,0 +1,38 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: iweb4u-human-live-chat\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: it\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+msgid "Key of your chat"
+msgstr "Chiave della vostra chat"
+
+msgid "You find the key in your ChatBell account under “Account and team” → “Install” (for a chat set up by a web agency: in the agency panel on the page “ChatBell”, “Set up” → “Install”). You can also paste the whole line of code; the key is taken from it."
+msgstr "Trovate la chiave nel vostro account ChatBell sotto «Account and team» → «Install» (per una chat configurata da un’agenzia web: nel pannello dell’agenzia, alla pagina «ChatBell», «Set up» → «Install»). Potete anche incollare l’intera riga di codice; la chiave viene ricavata da lì."
+
+msgid "The chat window is shown on your website."
+msgstr "La finestra della chat è visibile sul vostro sito."
+
+msgid "No valid key yet: the chat window is not shown."
+msgstr "Nessuna chiave valida per ora: la finestra della chat non è visibile."
+
+msgid "The chat only runs on the websites entered for this chat."
+msgstr "La chat funziona solo sui siti registrati per questa chat."
+
+msgid "Settings"
+msgstr "Impostazioni"
+
+msgid "No account yet?"
+msgstr "Non avete ancora un account?"
+
+msgid "Try free for 30 days"
+msgstr "Provate gratis per 30 giorni"
+
+msgid "ChatBell is a paid service (29 a month, plus VAT where applicable). The first month is free; people from your team answer."
+msgstr "ChatBell è un servizio a pagamento (29 al mese, più IVA se dovuta). Il primo mese è gratuito; rispondono persone del vostro team."
+
+msgid "Live chat answered by real people, with the ChatBell service: visitors write, your phone rings, you or your team answer. Enter the key of your chat under Settings → ChatBell."
+msgstr "Live chat con persone vere: i visitatori scrivono, il vostro telefono squilla, rispondete voi o il vostro team. Inserite la chiave della vostra chat sotto Impostazioni → ChatBell."

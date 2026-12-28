@@ -1,0 +1,38 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: iweb4u-human-live-chat\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: es\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+msgid "Key of your chat"
+msgstr "Clave de su chat"
+
+msgid "You find the key in your ChatBell account under “Account and team” → “Install” (for a chat set up by a web agency: in the agency panel on the page “ChatBell”, “Set up” → “Install”). You can also paste the whole line of code; the key is taken from it."
+msgstr "Encontrará la clave en su cuenta de ChatBell, en «Account and team» → «Install» (si el chat lo configuró una agencia web: en el panel de la agencia, página «ChatBell», «Set up» → «Install»). También puede pegar toda la línea de código; la clave se extrae de ella."
+
+msgid "The chat window is shown on your website."
+msgstr "La ventana de chat se muestra en su sitio web."
+
+msgid "No valid key yet: the chat window is not shown."
+msgstr "Aún no hay una clave válida: la ventana de chat no se muestra."
+
+msgid "The chat only runs on the websites entered for this chat."
+msgstr "El chat solo funciona en los sitios web registrados para este chat."
+
+msgid "Settings"
+msgstr "Ajustes"
+
+msgid "No account yet?"
+msgstr "¿Aún no tiene cuenta?"
+
+msgid "Try free for 30 days"
+msgstr "Probar gratis durante 30 días"
+
+msgid "ChatBell is a paid service (29 a month, plus VAT where applicable). The first month is free; people from your team answer."
+msgstr "ChatBell es un servicio de pago (29 al mes, más IVA cuando corresponda). El primer mes es gratis; responden personas de su equipo."
+
+msgid "Live chat answered by real people, with the ChatBell service: visitors write, your phone rings, you or your team answer. Enter the key of your chat under Settings → ChatBell."
+msgstr "Chat en vivo atendido por personas reales: los visitantes escriben, su teléfono suena y responde usted o su equipo. Introduzca la clave de su chat en Ajustes → ChatBell."

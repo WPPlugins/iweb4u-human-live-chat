@@ -4,7 +4,7 @@ Tags: live chat, chat, customer service, contact, website chat
 Requires at least: 5.0
 Tested up to: 7.2
 Requires PHP: 7.2
-Stable tag: 1.1.4
+Stable tag: 1.2.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -22,7 +22,7 @@ This plugin adds the ChatBell chat window to your WordPress website. You need a 
 * Answers from people, shown with their real first name
 * “Available now” or “Not available right now” in the window, so nobody writes into the void
 * A message form with e-mail or phone when nobody is around
-* Window texts in English, German, French and Italian
+* Window texts in English, German, French, Italian, Spanish, Portuguese and Dutch
 
 **What your team gets**
 
@@ -106,6 +106,10 @@ The stored key is deleted. Your ChatBell account and its conversations are not a
 
 == Changelog ==
 
+= 1.2.0 =
+* The settings page is available in German, French, Italian, Spanish, Portuguese and Russian.
+* The texts can now be translated on translate.wordpress.org.
+
 = 1.1.4 =
 * New name in the plugin directory: “iweb4u Human Live Chat”. The service and the settings page are still called ChatBell.
 
@@ -133,6 +137,9 @@ The stored key is deleted. Your ChatBell account and its conversations are not a
 * First version.
 
 == Upgrade Notice ==
+
+= 1.2.0 =
+Settings page in six more languages. Your key stays as it is.
 
 = 1.1.4 =
 New name in the plugin directory. Your key stays as it is.

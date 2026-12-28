@@ -1,0 +1,38 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: iweb4u-human-live-chat\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: de\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+msgid "Key of your chat"
+msgstr "Schlüssel Ihres Chats"
+
+msgid "You find the key in your ChatBell account under “Account and team” → “Install” (for a chat set up by a web agency: in the agency panel on the page “ChatBell”, “Set up” → “Install”). You can also paste the whole line of code; the key is taken from it."
+msgstr "Den Schlüssel finden Sie in Ihrem ChatBell-Konto unter «Konto und Team» → «Einbauen» (bei einem Chat, den eine Web-Agentur eingerichtet hat: im Agentur-Panel auf der Seite «ChatBell» unter «Einrichten» → «Einbauen»). Sie können auch die ganze Code-Zeile einfügen; der Schlüssel wird herausgelesen."
+
+msgid "The chat window is shown on your website."
+msgstr "Das Chat-Fenster wird auf Ihrer Website angezeigt."
+
+msgid "No valid key yet: the chat window is not shown."
+msgstr "Noch kein gültiger Schlüssel: Das Chat-Fenster wird nicht angezeigt."
+
+msgid "The chat only runs on the websites entered for this chat."
+msgstr "Der Chat läuft nur auf den Websites, die beim Chat eingetragen sind."
+
+msgid "Settings"
+msgstr "Einstellungen"
+
+msgid "No account yet?"
+msgstr "Noch kein Konto?"
+
+msgid "Try free for 30 days"
+msgstr "30 Tage kostenlos testen"
+
+msgid "ChatBell is a paid service (29 a month, plus VAT where applicable). The first month is free; people from your team answer."
+msgstr "ChatBell ist ein bezahlter Dienst (29 pro Monat, zuzüglich Mehrwertsteuer, wo sie anfällt). Der erste Monat ist kostenlos; es antworten Menschen aus Ihrem Team."
+
+msgid "Live chat answered by real people, with the ChatBell service: visitors write, your phone rings, you or your team answer. Enter the key of your chat under Settings → ChatBell."
+msgstr "Live-Chat mit echten Menschen: Besucher schreiben, Ihr Handy klingelt, Sie oder Ihr Team antworten. Den Schlüssel Ihres Chats tragen Sie unter Einstellungen → ChatBell ein."

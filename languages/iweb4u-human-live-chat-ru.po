@@ -1,0 +1,38 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: iweb4u-human-live-chat\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: ru\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+msgid "Key of your chat"
+msgstr "Ключ вашего чата"
+
+msgid "You find the key in your ChatBell account under “Account and team” → “Install” (for a chat set up by a web agency: in the agency panel on the page “ChatBell”, “Set up” → “Install”). You can also paste the whole line of code; the key is taken from it."
+msgstr "Ключ находится в вашей учётной записи ChatBell в разделе «Account and team» → «Install» (если чат настроило веб-агентство: в панели агентства на странице «ChatBell», «Set up» → «Install»). Можно вставить и всю строку кода: ключ будет взят из неё."
+
+msgid "The chat window is shown on your website."
+msgstr "Окно чата показывается на вашем сайте."
+
+msgid "No valid key yet: the chat window is not shown."
+msgstr "Действительного ключа пока нет: окно чата не показывается."
+
+msgid "The chat only runs on the websites entered for this chat."
+msgstr "Чат работает только на сайтах, указанных для этого чата."
+
+msgid "Settings"
+msgstr "Настройки"
+
+msgid "No account yet?"
+msgstr "Ещё нет учётной записи?"
+
+msgid "Try free for 30 days"
+msgstr "Попробовать бесплатно 30 дней"
+
+msgid "ChatBell is a paid service (29 a month, plus VAT where applicable). The first month is free; people from your team answer."
+msgstr "ChatBell — платный сервис (29 в месяц, плюс НДС, если он применяется). Первый месяц бесплатно; отвечают люди из вашей команды."
+
+msgid "Live chat answered by real people, with the ChatBell service: visitors write, your phone rings, you or your team answer. Enter the key of your chat under Settings → ChatBell."
+msgstr "Живой чат с настоящими людьми: посетитель пишет, ваш телефон звонит, отвечаете вы или ваша команда. Введите ключ чата в разделе «Настройки» → ChatBell."
