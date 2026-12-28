@@ -4,7 +4,7 @@ Tags: live chat, chat, customer service, contact, website chat
 Requires at least: 5.0
 Tested up to: 7.2
 Requires PHP: 7.2
-Stable tag: 1.2.0
+Stable tag: 1.2.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -13,6 +13,8 @@ Live chat with real people: visitors write, your phone rings, and you or your te
 == Description ==
 
 iweb4u Human Live Chat brings ChatBell to your WordPress website: live chat answered by real people. A visitor writes, your phone rings, and you or someone from your team answers, under your real first name. If nobody is available, the window says so honestly and takes a message with e-mail or phone number, which you receive by e-mail.
+
+**Price:** 29 a month in CHF, EUR or USD, plus VAT where applicable (Switzerland and Liechtenstein: 8.1%). The first month is free. One version with everything included; you can cancel any time in your account.
 
 This plugin adds the ChatBell chat window to your WordPress website. You need a ChatBell account: https://chatbell.io/en/wordpress/
 
@@ -37,8 +39,6 @@ This plugin adds the ChatBell chat window to your WordPress website. You need a 
 * ChatBell sets no cookies and does not store the visitor’s IP address in the chat
 * Conversations are deleted after 90 days, messages left by visitors after 12 months
 * Developed and operated in Switzerland
-
-ChatBell is a paid service: 29 a month (CHF, EUR or USD, plus VAT where applicable), one version with everything included. The first month is free; you can cancel any time in your account.
 
 == External services ==
 
@@ -106,6 +106,9 @@ The stored key is deleted. Your ChatBell account and its conversations are not a
 
 == Changelog ==
 
+= 1.2.1 =
+* The price is shown with its currencies on the settings page and at the top of the description.
+
 = 1.2.0 =
 * The settings page is available in German, French, Italian, Spanish, Portuguese and Russian.
 * The texts can now be translated on translate.wordpress.org.
@@ -137,6 +140,9 @@ The stored key is deleted. Your ChatBell account and its conversations are not a
 * First version.
 
 == Upgrade Notice ==
+
+= 1.2.1 =
+Clearer price information. Your key stays as it is.
 
 = 1.2.0 =
 Settings page in six more languages. Your key stays as it is.
